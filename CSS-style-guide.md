@@ -55,13 +55,15 @@ Ver os [recursos considerados](#declaration-order-research) ao tomar esta decis�
 ```
 <a name="declaration-order-research"></a>
 #### Recursos considerados
-Entraram na decisão final
+Guia utilizado
  - [Code Guide](http://codeguide.co/#css-declaration-order) por [Mark Otto](http://mdo.fm/) criador do [Bootstrap](http://expo.getbootstrap.com/)
+
+Boas alternativas
  - [CSS rule order](http://9elements.com/css-rule-order/) por [9 Elements](http://9elements.com/)
  - [Idiomatic CSS](https://github.com/necolas/idiomatic-css) por [Nicolas Gallagher](http://nicolasgallagher.com/)
  - [Concentric CSS](http://rhodesmill.org/brandon/2011/concentric-css/) ([GitHub](https://github.com/brandon-rhodes/Concentric-CSS/blob/master/style.css)) por [Brandon Rhodes](http://rhodesmill.org/brandon/)
 
-Utilizados para contrastar
+Outros
  - [Pesquisa sobre como os desenvolvedores organizam as declarações CSS](https://css-tricks.com/poll-results-how-do-you-order-your-css-properties/) feita pelo site [CSS-Tricks](https://css-tricks.com)
  - [Guia de estilo do Google](https://google.github.io/styleguide/htmlcssguide.xml#Declaration_Order) para desenvolvimento interno na empresa
  - [Pesquisa no Google: "how to order css declarations"](https://www.google.com.br/search?q=how%20to%20order%20css%20declarations)
