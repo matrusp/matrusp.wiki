@@ -42,9 +42,9 @@ Ver os [recursos considerados](#declaration-order-research) ao tomar esta decis√
   line-height: 1.5;
   color: #333;
   text-align: center;
-  cursor: pointer;
 
   /* Visual */
+  cursor: pointer;
   background-color: #f5f5f5;
   border: 1px solid #e5e5e5;
   border-radius: 3px;
