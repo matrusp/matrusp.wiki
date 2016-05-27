@@ -1,8 +1,6 @@
 Guia de estilo de CSS e SCSS
 ============================
 
-The following document outlines a reasonable style guide for CSS development. These guidelines strongly encourage the use of existing, common, sensible patterns. They should be adapted as needed to create your own style guide. (Parágrafo retirado [daqui](https://github.com/necolas/idiomatic-css)).
-
 Lista de conteúdo
 -----------------
 
@@ -12,7 +10,7 @@ Lista de conteúdo
 <a name="declaration-order"></a>
 ## Ordem de declarações
 
-Optamos por **separar conceitualmente** as declarações para **melhorar a compreensão** dos arquivos CSS. 
+Optamos por **separar conceitualmente** as declarações para **melhorar a compreensão** dos arquivos SCSS. 
 
 Isto contrapõe as recomendações do Google, por exemplo, que opta por ordenar alfabeticamente. Entretanto, considerando o tamanho do nosso projeto e da equipe, mantermos a consistência não é um problema grande como para deles. 
 
