@@ -1,5 +1,5 @@
-Guia de estilo de (S)CSS
-=====================
+Guia de estilo de CSS e SCSS
+============================
 
 The following document outlines a reasonable style guide for CSS development. These guidelines strongly encourage the use of existing, common, sensible patterns. They should be adapted as needed to create your own style guide. (Parágrafo retirado [daqui](https://github.com/necolas/idiomatic-css)).
 
@@ -20,37 +20,39 @@ Ver os [recursos considerados](#declaration-order-research) ao tomar esta decis�
 
 ### Exemplo 
 
+[Lista completa das propriedades](https://github.com/brigade/scss-lint/blob/master/data/property-sort-orders/recess.txt) em ordem, seguindo o [guia do Mark Otto](http://codeguide.co/#css-declaration-order). Esta lista está dentro do projeto [SCSS Lint](https://github.com/brigade/scss-lint).
+
 ```css
 
-.selector {
+.declaration-order {
   /* Positioning */
   position: absolute;
-  z-index: 10;
   top: 0;
   right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 100;
 
-  /* Display & Box Model */
-  display: inline-block;
-  overflow: hidden;
-  box-sizing: border-box;
+  /* Box-model */
+  display: block;
+  float: right;
   width: 100px;
   height: 100px;
-  padding: 10px;
-  border: 10px solid #333;
-  margin: 10px;
 
-  /* Color */
-  background: #000;
-  color: #fff;
-  
-  /* Text */
-  font-family: sans-serif;
-  font-size: 16px;
-  line-height: 1.4;
-  text-align: right;
-
-  /* Other */
+  /* Typography */
+  font: normal 13px "Helvetica Neue", sans-serif;
+  line-height: 1.5;
+  color: #333;
+  text-align: center;
   cursor: pointer;
+
+  /* Visual */
+  background-color: #f5f5f5;
+  border: 1px solid #e5e5e5;
+  border-radius: 3px;
+
+  /* Misc */
+  opacity: 1;
 }
 ```
 <a name="declaration-order-research"></a>
@@ -70,5 +72,3 @@ Utilizados para contrastar
 ## Questões a serem consideradas
 
 - [ ] Utilizar [SCSS Lint](https://github.com/brigade/scss-lint)?
-- [ ] Incluir uma página com um exemplo completo da ordem a ser seguida [como esse].(https://github.com/brigade/scss-lint/blob/master/data/property-sort-orders/recess.txt)
-- [ ] O exemplo ainda não está completo, não leva em consideração todos os recursos citados!
