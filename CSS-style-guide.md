@@ -24,7 +24,12 @@ TODO: Incluir uma página com um exemplo completo da ordem a ser seguida [como e
 
 
 ```css
-// TODO: Ainda não está completo, não leva em consideração todos os recursos abaixo citados!
+/**
+ *
+ * TODO: Ainda não está completo, não leva em consideração todos os recursos abaixo citados!
+ *
+ */
+
 .selector {
   /* Positioning */
   position: absolute;
