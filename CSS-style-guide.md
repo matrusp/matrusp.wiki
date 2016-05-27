@@ -12,7 +12,15 @@ Lista de conteúdo
 <a name="declaration-order"></a>
 ## 1. Ordem de declarações
 
-Optamos por separar as declarações conceitualmente para melhorar a compreensão dos arquivos. Isto contrapõe as recomendações do Google, por exemplo, que opta por ordenar alfabeticamente. Para o tamanho do nosso projeto e da equipe que contribui podemos nos dar este luxo. Ver os [recursos considerados](#declaration-order-research) ao tomar esta decisão.
+Optamos por **separar conceitualmente** as declarações para **melhorar a compreensão** dos arquivos CSS. 
+
+Isto contrapõe as recomendações do Google, por exemplo, que opta por ordenar alfabeticamente. Entretanto, considerando o tamanho do nosso projeto e da equipe, mantermos a consistência não é um problema grande como para deles. 
+
+Ver os [recursos considerados](#declaration-order-research) ao tomar esta decisão.
+
+### Exemplo 
+
+Ainda não está completo, não leva em consideração todos os recursos abaixo citados!
 
 ```css
 .selector {
