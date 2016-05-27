@@ -12,6 +12,8 @@ Lista de conteúdo
 <a name="declaration-order"></a>
 ## 1. Ordem de declarações
 
+Optamos por separar as declarações conceitualmente para melhorar a compreensão dos arquivos. Isto contrapõe as recomendações do Google, por exemplo, que opta por ordenar alfabeticamente. Para o tamanho do nosso projeto e da equipe que contribui podemos nos dar este luxo. Ver os [recursos considerados](#declaration-order-research) ao tomar esta decisão.
+
 ```css
 .selector {
   /* Positioning */
@@ -44,7 +46,7 @@ Lista de conteúdo
   cursor: pointer;
 }
 ```
-
+<a name="declaration-order-research"></a>
 #### Recursos considerados
  - [CSS and HTML code guide](http://codeguide.co/#css-declaration-order)
  - [CSS ordering rule](http://9elements.com/css-rule-order/) by [9 Elements](http://9elements.com/)
