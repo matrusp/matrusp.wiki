@@ -9,3 +9,5 @@ Esta área tem três seções principais
 
 ---
 Esta wiki está em constante mudança, contribua! :boom: :facepunch:
+
+P.S.: [Lista de exemplos](https://www.quora.com/What-are-some-examples-of-very-well-made-GitHub-wiki-pages-for-open-source-projects) de Wikis no GitHub em uma resposta do Quora.
