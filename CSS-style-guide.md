@@ -66,9 +66,9 @@ Utilizados para contrastar
  - [Guia de estilo do Google](https://google.github.io/styleguide/htmlcssguide.xml#Declaration_Order) para desenvolvimento interno na empresa
  - [Pesquisa no Google: "how to order css declarations"](https://www.google.com.br/search?q=how%20to%20order%20css%20declarations)
  
-<a name="considering"></>
+<a name="considering"></a>
 ## Questões a serem consideradas
 
 - [ ] Utilizar [SCSS Lint](https://github.com/brigade/scss-lint)?
-- [ ] Incluir uma página com um exemplo completo da ordem a ser seguida [como esse](https://github.com/brigade/scss-lint/blob/master/data/property-sort-orders/recess.txt)
+- [ ] Incluir uma página com um exemplo completo da ordem a ser seguida [como esse].(https://github.com/brigade/scss-lint/blob/master/data/property-sort-orders/recess.txt)
 - [ ] O exemplo ainda não está completo, não leva em consideração todos os recursos citados!
