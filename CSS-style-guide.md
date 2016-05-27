@@ -18,9 +18,6 @@ Isto contrapõe as recomendações do Google, por exemplo, que opta por ordenar 
 
 Ver os [recursos considerados](#declaration-order-research) ao tomar esta decisão.
 
-### Discussão
-Qual modelo seguir? Gostei bastante do [Concentric CSS](http://rhodesmill.org/brandon/2011/concentric-css/), mas algumas ideias podem confundir. O
-
 ### Exemplo 
 
 Incluir uma página com um exemplo completo da ordem a ser seguida [como esse](https://github.com/brigade/scss-lint/blob/master/data/property-sort-orders/recess.txt)
@@ -67,7 +64,7 @@ Entraram na decisão final
  - [Concentric CSS](http://rhodesmill.org/brandon/2011/concentric-css/) ([GitHub](https://github.com/brandon-rhodes/Concentric-CSS/blob/master/style.css)) por [Brandon Rhodes](http://rhodesmill.org/brandon/)
 
 Utilizados para contrastar
- - [Pesquisa: como você organiza as declarações?](https://css-tricks.com/poll-results-how-do-you-order-your-css-properties/) feita pelo site [CSS-Tricks](https://css-tricks.com)
+ - [Pesquisa sobre como os desenvolvedores organizam as declarações CSS](https://css-tricks.com/poll-results-how-do-you-order-your-css-properties/) feita pelo site [CSS-Tricks](https://css-tricks.com)
  - [Guia de estilo do Google](https://google.github.io/styleguide/htmlcssguide.xml#Declaration_Order) para desenvolvimento interno na empresa
  - [Pesquisa no Google: "how to order css declarations"](https://www.google.com.br/search?q=how%20to%20order%20css%20declarations)
  
