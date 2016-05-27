@@ -6,11 +6,11 @@ The following document outlines a reasonable style guide for CSS development. Th
 Lista de conteúdo
 -----------------
 
-1. [Ordem de declarações](#declaration-order)
+ - [Ordem de declarações](#declaration-order)
 
 
 <a name="declaration-order"></a>
-## 1. Ordem de declarações
+## Ordem de declarações
 
 Optamos por **separar conceitualmente** as declarações para **melhorar a compreensão** dos arquivos CSS. 
 
