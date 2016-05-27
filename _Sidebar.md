@@ -1,9 +1,9 @@
-## [Início](https://github.com/matrusp/matrusp/wiki)
+### [Início](https://github.com/matrusp/matrusp/wiki)
 
-## [Contribuindo](https://github.com/matrusp/matrusp/wiki/Contribute)
+### [Contribuindo](https://github.com/matrusp/matrusp/wiki/Contribute)
 
-## [Design](https://github.com/matrusp/matrusp/wiki/Design)
-#### Guias de estilo
+### [Como, onde e por quê?](https://github.com/matrusp/matrusp/wiki/Design)
+- Guias de estilo
   - [CSS](https://github.com/matrusp/matrusp/wiki/CSS-style-guide)
 
-## [Referências](https://github.com/matrusp/matrusp/wiki/Bookmarks)
+### [Referências](https://github.com/matrusp/matrusp/wiki/Bookmarks)
