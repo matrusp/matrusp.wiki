@@ -22,8 +22,9 @@ Ver os [recursos considerados](#declaration-order-research) ao tomar esta decis�
 
 TODO: Incluir uma página com um exemplo completo da ordem a ser seguida [como esse](https://github.com/brigade/scss-lint/blob/master/data/property-sort-orders/recess.txt)
 
-Ainda não está completo, não leva em consideração todos os recursos abaixo citados!
+
 ```css
+// TODO: Ainda não está completo, não leva em consideração todos os recursos abaixo citados!
 .selector {
   /* Positioning */
   position: absolute;
