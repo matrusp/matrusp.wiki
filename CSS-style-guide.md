@@ -7,7 +7,7 @@ Lista de conteúdo
 -----------------
 
  - [Ordem de declarações](#declaration-order)
-
+ - [Questões a serem consideradas e TODOs](#considering)
 
 <a name="declaration-order"></a>
 ## Ordem de declarações
@@ -20,15 +20,7 @@ Ver os [recursos considerados](#declaration-order-research) ao tomar esta decis�
 
 ### Exemplo 
 
-TODO: Incluir uma página com um exemplo completo da ordem a ser seguida [como esse](https://github.com/brigade/scss-lint/blob/master/data/property-sort-orders/recess.txt)
-
-
 ```css
-/**
- *
- * TODO: Ainda não está completo, não leva em consideração todos os recursos abaixo citados!
- *
- */
 
 .selector {
   /* Positioning */
@@ -74,3 +66,9 @@ Utilizados para contrastar
  - [Guia de estilo do Google](https://google.github.io/styleguide/htmlcssguide.xml#Declaration_Order) para desenvolvimento interno na empresa
  - [Pesquisa no Google: "how to order css declarations"](https://www.google.com.br/search?q=how%20to%20order%20css%20declarations)
  
+<a name="considering"></>
+## Questões a serem consideradas
+
+- [ ] Utilizar [SCSS Lint](https://github.com/brigade/scss-lint)?
+- [ ] Incluir uma página com um exemplo completo da ordem a ser seguida [como esse](https://github.com/brigade/scss-lint/blob/master/data/property-sort-orders/recess.txt)
+- [ ] O exemplo ainda não está completo, não leva em consideração todos os recursos citados!
