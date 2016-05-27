@@ -18,10 +18,14 @@ Isto contrapõe as recomendações do Google, por exemplo, que opta por ordenar 
 
 Ver os [recursos considerados](#declaration-order-research) ao tomar esta decisão.
 
+### Discussão
+Qual modelo seguir? Gostei bastante do [Concentric CSS](http://rhodesmill.org/brandon/2011/concentric-css/), mas algumas ideias podem confundir. O
+
 ### Exemplo 
 
-Ainda não está completo, não leva em consideração todos os recursos abaixo citados!
+Incluir uma página com um exemplo completo da ordem a ser seguida [como esse](https://github.com/brigade/scss-lint/blob/master/data/property-sort-orders/recess.txt)
 
+Ainda não está completo, não leva em consideração todos os recursos abaixo citados!
 ```css
 .selector {
   /* Positioning */
@@ -56,10 +60,14 @@ Ainda não está completo, não leva em consideração todos os recursos abaixo 
 ```
 <a name="declaration-order-research"></a>
 #### Recursos considerados
- - [CSS and HTML code guide](http://codeguide.co/#css-declaration-order)
- - [CSS ordering rule](http://9elements.com/css-rule-order/) by [9 Elements](http://9elements.com/)
- - [Idiomatic CSS](https://github.com/necolas/idiomatic-css) by [Nicolas Gallagher](http://nicolasgallagher.com/)
- - [CSS-Tricks poll on how developers do it](https://css-tricks.com/poll-results-how-do-you-order-your-css-properties/)
- - [Google style guide](https://google.github.io/styleguide/htmlcssguide.xml#Declaration_Order)
- - [Generic google search](https://www.google.com.br/search?q=how%20to%20order%20css%20declarations)
+Entraram na decisão final
+ - [Code Guide](http://codeguide.co/#css-declaration-order) por [Mark Otto](http://mdo.fm/) criador do [Bootstrap](http://expo.getbootstrap.com/)
+ - [CSS rule order](http://9elements.com/css-rule-order/) por [9 Elements](http://9elements.com/)
+ - [Idiomatic CSS](https://github.com/necolas/idiomatic-css) por [Nicolas Gallagher](http://nicolasgallagher.com/)
+ - [Concentric CSS](http://rhodesmill.org/brandon/2011/concentric-css/) ([GitHub](https://github.com/brandon-rhodes/Concentric-CSS/blob/master/style.css)) por [Brandon Rhodes](http://rhodesmill.org/brandon/)
+
+Utilizados para contrastar
+ - [Pesquisa: como você organiza as declarações?](https://css-tricks.com/poll-results-how-do-you-order-your-css-properties/) feita pelo site [CSS-Tricks](https://css-tricks.com)
+ - [Guia de estilo do Google](https://google.github.io/styleguide/htmlcssguide.xml#Declaration_Order) para desenvolvimento interno na empresa
+ - [Pesquisa no Google: "how to order css declarations"](https://www.google.com.br/search?q=how%20to%20order%20css%20declarations)
  
