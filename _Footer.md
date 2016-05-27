@@ -1,1 +1,1 @@
-Feito com :heart:
+Feito com carinho por alunos do IME - USP.
