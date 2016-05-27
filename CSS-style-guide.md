@@ -20,7 +20,7 @@ Ver os [recursos considerados](#declaration-order-research) ao tomar esta decis�
 
 ### Exemplo 
 
-Incluir uma página com um exemplo completo da ordem a ser seguida [como esse](https://github.com/brigade/scss-lint/blob/master/data/property-sort-orders/recess.txt)
+TODO: Incluir uma página com um exemplo completo da ordem a ser seguida [como esse](https://github.com/brigade/scss-lint/blob/master/data/property-sort-orders/recess.txt)
 
 Ainda não está completo, não leva em consideração todos os recursos abaixo citados!
 ```css
