@@ -1,11 +1,12 @@
 Guia de estilo de CSS e SCSS
 ============================
 
-Seguimos este [guia de estilo](http://codeguide.co/) criado por [Mark Otto](http://mdo.fm/), o criador do [Bootstrap](http://expo.getbootstrap.com/).
+Seguimos este [guia de estilo](http://codeguide.co/) (criado por [Mark Otto](http://mdo.fm/), o criador do [Bootstrap](http://expo.getbootstrap.com/)) com algumas modificações. Seções modificadas possuem um "*" no fim do nome.
 
 Lista de conteúdo
 -----------------
  - [Ordem de declarações](#declaration-order)
+ - [Comentários](#comments)
  - [Pesquisa considerada nas decisões](#research)
  - [Questões e TODOs](#questions-and-todos)
 
@@ -53,6 +54,21 @@ Isto contrapõe as recomendações do Google, por exemplo, que opta por ordenar 
   opacity: 1;
 }
 ```
+
+
+<a name="comments"></a>
+## Comentários
+
+Utilizaremos comentários desta forma:
+```scss
+// Meaningful comment presenting context or motivation
+```
+Em contraponto ao comentário padrão do CSS:
+```css
+/* Normal CSS comment */
+```
+
+Isto se deve ao fato do **SASS eliminar estes comentários** do primeiro tipo, ou seja, o **arquivo final** CSS gerado será **livre de comentários**. A *única exceção* a isso é um comentário inicial no arquivo X (TODO qual arquivo? _application.scss? _base_themes.scss?) que vai direcionar para esse repositório qualquer pessoa que esteja olhando o arquivo CSS no browser, que é o único lugar onde ele pode ser encontrado sozinho, sem os arquivos SCSS.
 
 
 <a name="research"></a>
