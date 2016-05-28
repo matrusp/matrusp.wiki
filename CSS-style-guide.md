@@ -15,9 +15,7 @@ Lista de conteúdo
 
 Optamos por **separar conceitualmente** as declarações para **melhorar a compreensão** dos arquivos SCSS. 
 
-Isto contrapõe as recomendações do Google, por exemplo, que opta por ordenar alfabeticamente. Entretanto, considerando o tamanho do nosso projeto e da equipe, mantermos a consistência não é um problema grande como para deles. 
-
-Ver os [recursos considerados](#research) ao tomar esta decisão.
+Isto contrapõe as recomendações do Google, por exemplo, que opta por ordenar alfabeticamente. Entretanto, considerando o tamanho do nosso projeto e da equipe, mantermos a consistência não é um problema grande como para deles.
 
 #### Exemplo 
 
