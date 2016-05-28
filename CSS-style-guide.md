@@ -61,11 +61,20 @@ Isto contrapõe as recomendações do Google, por exemplo, que opta por ordenar 
 
 Utilizaremos comentários desta forma:
 ```scss
-// Meaningful comment presenting context or motivation
+// Meaningful comment presenting context or motivation with no more
+// than 72 characters, keeping it consistent with commits comments.
 ```
-Em contraponto ao comentário padrão do CSS:
+Em contraponto ao comentário padrão do CSS e outros estilos:
 ```css
 /* Normal CSS comment */
+
+/**
+ * Another type of comment
+ * useful in its own right
+ * but not in this project
+ */
+
+// Right type but too long of a comment, and so lacks consistency with other practices in the project
 ```
 
 Isto se deve ao fato do **SASS eliminar estes comentários** do primeiro tipo, ou seja, o **arquivo final** CSS gerado será **livre de comentários**. 
