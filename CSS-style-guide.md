@@ -65,7 +65,7 @@ Utilizaremos comentários desta forma:
 // than 72 characters, keeping it consistent with commits comments.
 ```
 Em contraponto ao comentário padrão do CSS e outros estilos:
-```css
+```scss
 /* Normal CSS comment */
 
 /**
