@@ -19,7 +19,7 @@ Isto contrapõe as recomendações do Google, por exemplo, que opta por ordenar 
 
 #### Exemplo 
 
-[Lista completa das propriedades](https://github.com/brigade/scss-lint/blob/master/data/property-sort-orders/recess.txt) em ordem. (Ela segue o [guia do Mark Otto](http://codeguide.co/#css-declaration-order))
+[Lista completa das propriedades](https://github.com/brigade/scss-lint/blob/master/data/property-sort-orders/recess.txt) em ordem.
 
 ```css
 .declaration-order {
