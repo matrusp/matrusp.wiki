@@ -60,7 +60,7 @@ Ver os [recursos considerados](#research) ao tomar esta decisão.
 <a name="research"></a>
 ## Pesquisa considerada nas decisões
 Guia utilizado
- - [Code Guide](http://codeguide.co/#css-declaration-order) por [Mark Otto](http://mdo.fm/) criador do [Bootstrap](http://expo.getbootstrap.com/)
+ - [Code Guide](http://codeguide.co/) por [Mark Otto](http://mdo.fm/) criador do [Bootstrap](http://expo.getbootstrap.com/)
 
 Boas alternativas
  - [CSS rule order](http://9elements.com/css-rule-order/) por [9 Elements](http://9elements.com/)
