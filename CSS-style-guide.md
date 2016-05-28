@@ -1,11 +1,14 @@
 Guia de estilo de CSS e SCSS
 ============================
 
+Seguimos este [guia de estilo](http://codeguide.co/) criado por [Mark Otto](http://mdo.fm/), o criador do [Bootstrap](http://expo.getbootstrap.com/).
+
 Lista de conteúdo
 -----------------
-
  - [Ordem de declarações](#declaration-order)
- - [Questões a serem consideradas e TODOs](#considering)
+ - [Pesquisa considerada nas decisões](#research)
+ - [Questões e TODOs](#questions-and-todos)
+
 
 <a name="declaration-order"></a>
 ## Ordem de declarações
@@ -14,14 +17,13 @@ Optamos por **separar conceitualmente** as declarações para **melhorar a compr
 
 Isto contrapõe as recomendações do Google, por exemplo, que opta por ordenar alfabeticamente. Entretanto, considerando o tamanho do nosso projeto e da equipe, mantermos a consistência não é um problema grande como para deles. 
 
-Ver os [recursos considerados](#declaration-order-research) ao tomar esta decisão.
+Ver os [recursos considerados](#research) ao tomar esta decisão.
 
-### Exemplo 
+#### Exemplo 
 
-[Lista completa das propriedades](https://github.com/brigade/scss-lint/blob/master/data/property-sort-orders/recess.txt) em ordem, seguindo o [guia do Mark Otto](http://codeguide.co/#css-declaration-order). Esta lista está dentro do projeto [SCSS Lint](https://github.com/brigade/scss-lint).
+[Lista completa das propriedades](https://github.com/brigade/scss-lint/blob/master/data/property-sort-orders/recess.txt) em ordem. (Ela segue o [guia do Mark Otto](http://codeguide.co/#css-declaration-order))
 
 ```css
-
 .declaration-order {
   /* Positioning */
   position: absolute;
@@ -53,8 +55,10 @@ Ver os [recursos considerados](#declaration-order-research) ao tomar esta decis�
   opacity: 1;
 }
 ```
-<a name="declaration-order-research"></a>
-#### Recursos considerados
+
+
+<a name="research"></a>
+## Pesquisa considerada nas decisões
 Guia utilizado
  - [Code Guide](http://codeguide.co/#css-declaration-order) por [Mark Otto](http://mdo.fm/) criador do [Bootstrap](http://expo.getbootstrap.com/)
 
@@ -68,7 +72,8 @@ Outros
  - [Guia de estilo do Google](https://google.github.io/styleguide/htmlcssguide.xml#Declaration_Order) para desenvolvimento interno na empresa
  - [Pesquisa no Google: "how to order css declarations"](https://www.google.com.br/search?q=how%20to%20order%20css%20declarations)
  
-<a name="considering"></a>
+
+<a name="questions-and-todos"></a>
 ## Questões a serem consideradas
 
 - [ ] Utilizar [SCSS Lint](https://github.com/brigade/scss-lint)?
