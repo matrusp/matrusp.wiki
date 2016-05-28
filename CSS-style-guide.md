@@ -6,7 +6,7 @@ Seguimos este [guia de estilo](http://codeguide.co/) (criado por [Mark Otto](htt
 Lista de conteúdo
 -----------------
  - [Ordem de declarações](#declaration-order)
- - [Comentários](#comments)
+ - [Comentários](#comments)*
  - [Pesquisa considerada nas decisões](#research)
  - [Questões e TODOs](#questions-and-todos)
 
