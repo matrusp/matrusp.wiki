@@ -45,6 +45,7 @@ Isto contrapõe as recomendações do Google, por exemplo, que opta por ordenar 
   text-align: center;
 
   /* Visual */
+  vertical-align: middle;
   cursor: pointer;
   background-color: #f5f5f5;
   border: 1px solid #e5e5e5;
