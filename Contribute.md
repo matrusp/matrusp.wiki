@@ -5,8 +5,10 @@ Como contribuir para o MatrUSP
 
 Buscamos construir uma base de código que torne *fácil* a *compreensão* da estrutura do software e que seja *clara*, *objetiva* e *uniforme*. Com essa finalidade, procuramos as melhores práticas a serem adotadas em cada etapa do desenvolvimento e, em alguns casos, adaptamos o que for necessário ou conveniente. Todas as decisões tomadas, assim como suas fundamentações e justificações, serão documentadas nesta wiki. Qualquer dúvida pesquise aqui primeiro.
 
+Todo código e texto que **não** será apresentado a algum usuário (*diferente* deste que você está lendo) será escrito em **inglês**. Isso inclui as mensagens de *commits* e *comentários* no código, por exemplo.
+
 SASS
--------------------
+----
 Rode `ruby -v`. Caso necessite, [instale Ruby](https://www.ruby-lang.org/pt/documentation/installation/).
 
 Rode `sass -v`. Caso necessite, [instale Sass](http://sass-lang.com/install).
@@ -16,7 +18,19 @@ Dentro do diretório do projeto, execute este comando:
 sass --watch styles/sass:styles/css
 ```
 
-Itens **exigidos** para o padrão adotado (arbitrariamente)
-----------------------------------------------------------
- - Todo código e texto que **não** será apresentado a algum usuário (*diferente* deste que você está lendo) será escrito em **inglês**. Isso inclui as mensagens de *commits* e *comentários* no código, por exemplo
- - **Sempre** seguir estas [7 regras para escrever um bom commit](http://chris.beams.io/posts/git-commit/#seven-rules)
+JsDoc
+-----
+Rode `npm -v`. Caso necessite, [instale Node.js](https://nodejs.org/en/).
+
+Instale _globalmente_ o JsDoc:
+``` shell
+sudo npm install jsdoc -g
+```
+_(Observação: a instalação é global por praticidade, se quiser testar, pode instalar localmente)_
+
+
+Siga o [padrão do JsDoc](http://usejsdoc.org/) para criar construtores, funções, etc.
+
+Commits
+-------
+Seguir estas [7 regras para escrever um bom commit](http://chris.beams.io/posts/git-commit/#seven-rules)
