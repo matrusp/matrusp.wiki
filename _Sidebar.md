@@ -2,8 +2,8 @@
 
 ### [Contribuindo](https://github.com/matrusp/matrusp/wiki/Contribute)
 
-### [Como, onde e por quê?](https://github.com/matrusp/matrusp/wiki/Design)
-- Guias de estilo
-  - [CSS](https://github.com/matrusp/matrusp/wiki/CSS-style-guide)
+### [Guias de estilo](https://github.com/matrusp/matrusp/wiki/Design)
+- [CSS](https://github.com/matrusp/matrusp/wiki/CSS-style-guide)
+- [JS](https://github.com/matrusp/matrusp/wiki/JS-style-guide)
 
 ### [Referências](https://github.com/matrusp/matrusp/wiki/Bookmarks)
