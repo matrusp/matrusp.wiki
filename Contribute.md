@@ -34,3 +34,7 @@ Siga o [padrão do JsDoc](http://usejsdoc.org/) para criar construtores, funçõ
 Commits
 -------
 Seguir estas [7 regras para escrever um bom commit](http://chris.beams.io/posts/git-commit/#seven-rules)
+
+Misc
+----
+Identar com 2 espaços. ([Como fazer para Sublime Text](http://stackoverflow.com/questions/9474090/how-do-i-force-sublime-text-2-to-indent-two-spaces-per-tab))
