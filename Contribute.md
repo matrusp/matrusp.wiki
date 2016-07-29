@@ -13,7 +13,7 @@ Rode `ruby -v`. Caso necessite, [instale Ruby](https://www.ruby-lang.org/pt/docu
 
 Rode `sass -v`. Caso necessite, [instale Sass](http://sass-lang.com/install).
 
-Dentro do diretório do projeto, execute este comando:
+No diretório raiz do projeto, execute este comando:
 ``` shell
 sass --watch styles/sass:styles/css
 ```
@@ -24,16 +24,24 @@ Rode `npm -v`. Caso necessite, [instale Node.js](https://nodejs.org/en/).
 
 Instale _globalmente_ o JsDoc:
 ``` shell
-sudo npm install jsdoc -g
+sudo npm install jsdoc --global
 ```
-_(Observação: a instalação é global por praticidade, se quiser testar, pode instalar localmente)_
 
+No diretório raiz do projeto, execute este comando para atualizar a documentação:
+``` shell
+jsdoc js/*.js --destination js/docs
+```
+E abra a documentação em `http://.../matrusp/js/doc`.
 
-Siga o [padrão do JsDoc](http://usejsdoc.org/) para criar construtores, funções, etc.
+[Aqui](http://speakingjs.com/es5/ch29.html) tem uma boa referência para entender como usar as tags do JSDoc.
+
+Siga [os padrões do JsDoc](http://usejsdoc.org/) para criar comentários no código sobre construtores, funções, etc.
+
+_(Observação: a instalação global é por praticidade, se quiser testar, claro que pode instalar localmente)_.
 
 Commits
 -------
-Seguir estas [7 regras para escrever um bom commit](http://chris.beams.io/posts/git-commit/#seven-rules)
+Seguir estas [7 regras para escrever um bom commit](http://chris.beams.io/posts/git-commit/#seven-rules).
 
 Misc
 ----
