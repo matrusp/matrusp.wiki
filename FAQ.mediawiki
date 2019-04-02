@@ -1,0 +1,19 @@
+== O que é o MatrUSP? ==
+O MatrUSP é um combinador para disciplinas da Universidade de São Paulo. Com ele é possível escolher disciplinas e verificar as diferentes combinações que podem ser feitas com elas. É possível salvar a grade formada no servidor ou em um arquivo pessoal, exportar para calendário ou imprimir.
+
+== O MatrUSP possui vínculo com a USP? ==
+Não. O MatrUSP é uma iniciativa de alguns professores e alunos da USP, mas não possui vínculo oficial. O conteúdo é fornecido de maneira meramente informativa e para informações corretas, o Jupiterweb deve ser consultado.
+
+== De onde o MatrUSP obtém seus dados?==
+Os dados são obtidos através de uma varredura do Jupiterweb. Nenhuma outra fonte é utilizada para isso. Os dados são atualizados diariamente à meia-noite, portanto podem haver algumas diferenças entre as informações disponíveis.
+
+== Uma disciplina não possui os dados corretos / não possui todas as informações. O que fazer?==
+Verifique se as informações constam no Jupiterweb: muitas vezes algumas informações não são registradas pelas unidades.
+Espere até o próximo dia para que as novas informações sejam coletadas pelo MatrUSP.
+Caso as informações corretas ainda não apareçam, entre em contato com o apoiobcc@linux.ime.usp.br para que investiguemos o problema.
+
+== Como o MatrUSP funciona?==
+Todo dia à meia-noite, nós rodamos um [script Python](py/parse_usp.py) que varre o JupiterWeb em busca de
+oferecimentos de disciplinas. Os dados são processados e convertidos em um arquivo JSON
+que é salvo em disco no servidor. Quando um usuário acessa o MatrUSP, transmitimos este arquivo.
+Toda a lógica de combinações de disciplinas é feita no cliente.
