@@ -1,5 +1,7 @@
 ### [Início](https://github.com/matrusp/matrusp/wiki)
 
+### [FAQ](https://github.com/matrusp/matrusp/wiki/FAQ)
+
 ### [Contribuindo](https://github.com/matrusp/matrusp/wiki/Contribute)
 
 ### [Guias de estilo](https://github.com/matrusp/matrusp/wiki/Design)
