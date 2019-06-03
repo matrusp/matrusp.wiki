@@ -15,6 +15,9 @@ Caso as informações corretas ainda não apareçam, entre em contato com o apoi
 == Uma disciplina não aparece==
 Verifique se a disciplina possui oferecimento. Para manter o site mais leve, apenas as disciplinas com oferecimento no semestre atual são registradas no sistema.
 
+== Nenhuma disciplina aparece==
+Calma, isto é normal: Ao chegar no final do semestre, todos os oferecimentos são removidos do Jupiterweb em preparação para as unidades cadastrarem os horários do próximo semestre. Quando isto acontecer, aguarde algumas semanas que as novas disciplinas irão aparecer.
+
 == Como o MatrUSP funciona?==
 Todo dia à meia-noite, nós rodamos um [script Python](py/parse_usp.py) que varre o JupiterWeb em busca de
 oferecimentos de disciplinas. Os dados são processados e convertidos em um arquivo JSON
